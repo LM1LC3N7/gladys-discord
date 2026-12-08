@@ -144,3 +144,5 @@ Vos messages transitent par Discord comme tout message Discord.
 L'intégration n'écrit rien sur le disque : Gladys ne garde que le lien entre
 un identifiant Discord et un utilisateur Gladys, que vous pouvez supprimer
 depuis le bloc **Lier mon compte**.
+
+Discord et son logo sont des marques de Discord Inc.. Cette intégration est non officielle, sans lien avec Discord Inc. ni approuvée par Discord Inc..

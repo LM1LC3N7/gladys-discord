@@ -134,3 +134,5 @@ Your messages travel through Discord like any Discord message. The
 integration writes nothing on disk: Gladys only keeps the link between a
 Discord user id and a Gladys user, which you can remove from the **Link my
 account** block.
+
+Discord and its logo are trademarks of Discord Inc.. This integration is unofficial and is not affiliated with, endorsed or sponsored by Discord Inc..

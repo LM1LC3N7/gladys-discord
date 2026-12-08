@@ -38,3 +38,7 @@
 ## Next patch
 
 - Migration review w11 r1 minors (`_lots/migration-reviews/w11-gladys-discord-r1.md`): the README `npm test` line omits `--test-timeout=60000`.
+
+## Decisions
+
+- 2026-12-08 — Logo: permitted; https://discord.com/branding ('Feel free to use our logo in color, black or white'; marks may be used to say you are a Discord user, without implying sponsorship); logo = black nav logo SVG of that page (cdn.prod.website-files.com/6257adef93867e50d84d30e2/67ed8194f41d7d8eade32c90_Logo.svg); holder 'Discord Inc.' read there.
